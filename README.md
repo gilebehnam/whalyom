@@ -292,7 +292,7 @@ Whalya was founded by **[Behnam Jafari Balalami](https://behnaam.com)**. More ab
 
 ## Who makes it
 
-Whalyom is made by **[Behnam Jafari Balalami](https://behnaam.com)**, founder of Whalya, a product-led venture studio (Whalyom, Whalory, Whalyon), Tehran.
+Whalyom is made by **[Behnam Jafari Balalami](https://behnaam.com)**, founder of Whalya, a product-led venture studio (Whalyom, Whalory, Whalyon), based in the UK.
 
 | | |
 |---|---|

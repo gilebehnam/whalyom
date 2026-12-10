@@ -2,11 +2,11 @@
   "_about": "Who makes Whalyom and how to reach him. One source for the website footer, the open-source README, package and plugin authors and the security contact. From behnaam.com (2026-11-06).",
   "name": "Behnam Jafari Balalami",
   "name_fa": "بهنام جعفری",
-  "title": "Founder of Whalya Venture Studio (Whalyom, Whalory, Whalyon)",
+  "title": "Founder of Whalya, a product-led venture studio (Whalyom, Whalory, Whalyon)",
   "title_fa": "بنیان‌گذار ونچر استودیوی والیا (والیوم، والوری، والیون)",
   "studio": { "name": "Whalya", "name_fa": "والیا", "products": ["Whalyom", "Whalory", "Whalyon"] },
-  "city": "Tehran",
-  "city_fa": "تهران",
+  "city": "United Kingdom",
+  "city_fa": "بریتانیا",
   "email": "bjafaribox@gmail.com",
   "phone": "+98 912 464 75 35",
   "site": "https://behnaam.com",
@@ -14,7 +14,8 @@
   "links": {
     "linkedin": "https://www.linkedin.com/in/behnamjafari",
     "telegram": "https://t.me/gilebehnam",
-    "instagram": "https://www.instagram.com/gilebehnam/"
+    "instagram": "https://www.instagram.com/gilebehnam/",
+    "x": "https://x.com/gilebehnam"
   },
   "product_site": "https://whalyom.com"
 }
