@@ -286,7 +286,7 @@ Whalyom is made by **[Whalya](https://github.com/whalya-studio)**, a product-led
 | Product | What it does | Website |
 |:--|:--|:--|
 | **[Whalory](https://github.com/gilebehnam/whalory)** | Makes the AI you already use write like a professional copywriter, in English and Persian, with local linters. | [whalory.com](https://whalory.com) |
-| **[Whalyon](https://github.com/gilebehnam/whalyon)** | A business health check: 40 statements, 8 areas, a report card that finds the root cause, not the symptom. | [whalyon.com](https://whalyon.com) |
+| **[Whalyon](https://github.com/gilebehnam/whalyon)** | Short assessments in Persian for people and businesses: 149 tests, each ending in a plain-language report and one next step. All experimental; an assessment, not a diagnosis. | [whalyon.com](https://whalyon.com) |
 
 Whalya was founded by **[Behnam Jafari Balalami](https://behnaam.com)**. More about the studio: [github.com/whalya-studio](https://github.com/whalya-studio).
 
